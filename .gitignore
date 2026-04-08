@@ -1,0 +1,6 @@
+code_agent/
+skills_from_git/
+code_agent_v1.zip
+__pycache__/
+.DS_Store
+*.pyc
